@@ -1,0 +1,16 @@
+{
+  "source_id": "data_gov_in_nhai_stateut_project_delay_status_2024",
+  "observation_checksum": "43828e52b648a8192b80a2abc5dc1ffb450d2e0318266527541bf1bb76700c27",
+  "path": "data/processed/publication_history/data_gov_in_nhai_stateut_project_delay_status_2024/43828e52b648a8192b80a2abc5dc1ffb450d2e0318266527541bf1bb76700c27.parquet",
+  "sha256": "c9688ca9d2eb3f163bc8226aa142e8ef5071d1c565a5569b1081c33c8794e920",
+  "row_count": 33,
+  "source_as_of_date": "2024-03-31",
+  "publication_date": null,
+  "citations": {
+    "permanent_identifier": "nid=603636893 (resource page) / file RS_Session_266_AU_1845_A_to_C.csv",
+    "anchor": "resource_file:https://data.gov.in/sites/default/files/RS_Session_266_AU_1845_A_to_C.csv",
+    "note": "Official file discovered from data.gov.in resource metadata and parsed with deterministic connector logic."
+  },
+  "source_documents": [],
+  "data_changed_at": null
+}
